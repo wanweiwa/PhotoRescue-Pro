@@ -3,7 +3,8 @@ Images Repair tools(AI Code),or joke?XD
 # PhotoRescue Pro 🛡️
 
 ![Python Version](https://img.shields.io/badge/python-3.7%2B-blue)
-
+![License](https://img.shields.io/badge/license-GPL3.0-green)
+![Version](https://img.shields.io/badge/version-1.0.0-orange)
 
 **专业级图片文件修复工具** - 从损坏/不完整的文件中恢复图像数据
 
